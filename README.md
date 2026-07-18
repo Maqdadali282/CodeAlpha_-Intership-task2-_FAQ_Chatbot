@@ -24,7 +24,3 @@ First run auto-downloads required NLTK data (`punkt`, `stopwords`, `wordnet`) â€
 ## Tuning
 - Add more FAQ entries to `faqs.json` for better coverage â€” more data = better matches.
 - Raise `SIMILARITY_THRESHOLD` in `chatbot.py` if the bot answers confidently but incorrectly on unrelated questions; lower it if it's too often saying "I don't know."
-
-## For submission
-- Rename repo to `CodeAlpha_FAQ_Chatbot`.
-- Record a demo showing a few Q&A exchanges (including one "I don't know" case) for the LinkedIn video.
