@@ -1,0 +1,14 @@
+[
+  {"question": "What is CodeAlpha?", "answer": "CodeAlpha is a software development company offering internships in domains like AI, Web Development, and Data Science."},
+  {"question": "How do I apply for the internship?", "answer": "You apply through the CodeAlpha website by filling out the registration form for your chosen domain."},
+  {"question": "What is the duration of the internship?", "answer": "The internship duration is typically one month, but it can vary based on the program."},
+  {"question": "Is the internship paid or unpaid?", "answer": "The CodeAlpha internship is unpaid, but it provides a certificate, letter of recommendation, and practical experience."},
+  {"question": "How many tasks do I need to complete?", "answer": "You need to complete a minimum of two or three tasks out of the four listed for your domain."},
+  {"question": "Where do I submit my completed tasks?", "answer": "You submit completed tasks through the submission form shared in your respective WhatsApp group."},
+  {"question": "Do I get a certificate after the internship?", "answer": "Yes, you receive a QR-verified completion certificate along with a unique ID certificate."},
+  {"question": "Can I get a letter of recommendation?", "answer": "Yes, a letter of recommendation is provided based on your performance during the internship."},
+  {"question": "What should I upload to GitHub?", "answer": "Upload your complete project source code to GitHub in a repository named CodeAlpha_ProjectName."},
+  {"question": "Do I need to post about the internship on LinkedIn?", "answer": "Yes, you should share your internship status on LinkedIn and tag @CodeAlpha, and post a video explanation with your GitHub repo link."},
+  {"question": "What happens if I submit only one task?", "answer": "Submitting only one task is considered incomplete, and no certificate will be issued in that case."},
+  {"question": "How can I contact CodeAlpha for support?", "answer": "You can contact CodeAlpha via WhatsApp at +91 9336576683 or email services@codealpha.tech."}
+]
